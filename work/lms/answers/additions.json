@@ -1,0 +1,178 @@
+[
+  {
+    "number": "bs-01", "ch": 6, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 44 · Câu 17",
+    "question": "Lệnh giới hạn bán là lệnh nhà đầu tư yêu cầu gì?",
+    "options": ["Bán cao hơn hoặc bằng giá giới hạn", "Bán thấp hơn hoặc bằng giá giới hạn", "Bán cao hơn giá thị trường", "Bán thấp hơn giá thị trường"],
+    "answer": "A",
+    "why": "Hãy coi giá giới hạn bán là **giá thấp nhất bạn chấp nhận**. Nếu đặt bán ở 20.000 đồng, bạn chấp nhận khớp ở 20.000 đồng hoặc cao hơn, miễn có lệnh mua phù hợp. Với lệnh giới hạn mua, chiều so sánh đảo lại vì người mua muốn trả giá thấp."
+  },
+  {
+    "number": "bs-02", "ch": 6, "source": "TNM MINH TÂN · Trang 27 · Câu 188",
+    "question": "Tại thị trường thứ cấp, giá cả chứng khoán do ai quyết định?",
+    "options": ["Nhà nước quy định", "Nhà phát hành quy định", "Quan hệ cung cầu quyết định", "Thị trường chứng khoán quyết định"],
+    "answer": "C",
+    "why": "Trên thị trường thứ cấp, người mua và người bán giao dịch chứng khoán đã phát hành. Mức giá hình thành khi các lệnh mua và bán gặp nhau, tức là do **cung và cầu**. Sở giao dịch vận hành hệ thống để các lệnh gặp nhau."
+  },
+  {
+    "number": "bs-03", "ch": 6, "source": "TNM MINH TÂN · Trang 27 · Câu 191",
+    "question": "Chỉ số VN30-Index được xây dựng từ nhóm cổ phiếu nào?",
+    "options": ["Tất cả các mã cổ phiếu trên cả hai sàn HOSE và HNX", "Tất cả các mã cổ phiếu trên sàn HOSE", "30 mã cổ phiếu tiêu biểu trên sàn HOSE", "30 mã cổ phiếu tiêu biểu trên sàn HNX"],
+    "answer": "C",
+    "why": "VN30 thuộc bộ chỉ số của HOSE. Rổ này gồm **30 cổ phiếu đủ tiêu chí theo quy tắc HOSE**, trong đó quy mô và thanh khoản là hai dấu hiệu giúp bạn nhớ. Phương án nói «tất cả» mô tả phạm vi khác.",
+    "reference": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2374581/Form_Factsheet_MCIndices_VN_T05.2025.pdf#page=7"
+  },
+  {
+    "number": "bs-04", "ch": 6, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 47 · Câu 19",
+    "question": "Đặc điểm nào mô tả Sở giao dịch chứng khoán?\nI. Thị trường giao dịch tập trung.\nII. Giao dịch chứng khoán niêm yết.\nIII. Thị trường thương lượng.",
+    "options": ["I và II", "I, II và III", "II và III", "Tất cả đều đúng"],
+    "answer": "A",
+    "why": "Theo cách phân loại trong chương 6, Sở là nơi tổ chức thị trường **tập trung**, gắn với chứng khoán niêm yết. «Thị trường thương lượng» là cách đề mô tả OTC. Một sở vẫn có thể tổ chức giao dịch theo phương thức thỏa thuận, vì phương thức giao dịch và loại thị trường là hai tiêu chí khác nhau."
+  },
+  {
+    "number": "bs-05", "ch": 7, "source": "TNM TỔNG ÔN · Trang 1 · Câu 1",
+    "question": "Trái phiếu X có mệnh giá 100.000 đồng/trái phiếu, lãi suất danh nghĩa 10%/năm và trả lãi cuối mỗi năm. Nhà đầu tư A mua lúc phát hành cách đây 3 năm với giá bằng mệnh giá. Sau khi nhận lãi năm thứ ba, A bán với giá 101.000 đồng/trái phiếu. Lãi suất hoàn vốn của A là bao nhiêu?",
+    "options": ["11%", "10,3%", "9,8%", "10%"],
+    "answer": "B",
+    "why": "Trái tức mỗi năm = 100.000 × 10% = 10.000 đồng. Ghi dòng tiền theo từng năm: bỏ 100.000 lúc mua, thu 10.000 ở năm 1, 10.000 ở năm 2 và 111.000 ở năm 3 (lãi cộng giá bán). Tìm r sao cho 100.000 = 10.000/(1+r) + 10.000/(1+r)^2 + 111.000/(1+r)^3. Nghiệm xấp xỉ **10,30%/năm**."
+  },
+  {
+    "number": "bs-06", "ch": 7, "source": "TNM TỔNG ÔN · Trang 1 · Câu 2",
+    "question": "Trái phiếu X có mệnh giá 100.000 đồng, kỳ hạn 7 năm, lãi suất danh nghĩa 9%/năm, trả lãi vào cuối mỗi năm. Trái phiếu đã trả lãi 5 lần. Lãi suất thị trường hiện tại là 10%/năm. Giá trái phiếu X ở đầu năm thứ 6 là bao nhiêu?",
+    "options": ["101.759 đồng/trái phiếu", "98.264,5 đồng/trái phiếu", "100.000 đồng/trái phiếu", "99.850 đồng/trái phiếu"],
+    "answer": "B",
+    "why": "Còn **7 − 5 = 2** kỳ trả lãi. Mỗi kỳ nhận 100.000 × 9% = 9.000 đồng, kỳ cuối nhận thêm gốc. Dùng 10% để chiết khấu: 9.000/1,10 + 109.000/1,10^2 ≈ **98.264,5 đồng**. Trái tức 9% thấp hơn tỷ suất thị trường 10% nên giá nhỏ hơn mệnh giá."
+  },
+  {
+    "number": "bs-07", "ch": 7, "source": "TNM TỔNG ÔN · Trang 2 · Câu 5",
+    "question": "Trái phiếu Y có mệnh giá 100.000 đồng, kỳ hạn 5 năm, lãi suất danh nghĩa 10%/năm, trả lãi cuối mỗi năm và đã trả lãi 4 lần. Vào đầu năm thứ 5, nhà đầu tư A yêu cầu mức sinh lời 12%/năm. Giá thị trường là 97.000 đồng/trái phiếu. Theo mô hình định giá, A có nên mua không?",
+    "options": ["Nên mua vì giá ước định lớn hơn giá thị trường", "Nên mua vì giá ước định nhỏ hơn giá thị trường", "Không nên mua vì giá ước định nhỏ hơn giá thị trường", "Không nên mua vì giá ước định lớn hơn giá thị trường"],
+    "answer": "A",
+    "why": "Còn một lần nhận 10.000 đồng lãi và 100.000 đồng gốc. Quy số tiền cuối năm về hôm nay theo mức A yêu cầu: 110.000/1,12 ≈ **98.214,3 đồng**. Giá thị trường 97.000 đồng thấp hơn mức A có thể trả, nên theo giả định của đề, A mua."
+  },
+  {
+    "number": "bs-08", "ch": 7, "source": "TNM TỔNG ÔN · Trang 2 · Câu 6",
+    "question": "Trái phiếu X có mệnh giá 100.000 đồng, kỳ hạn 5 năm, lãi suất danh nghĩa 10%/năm, trả lãi cuối mỗi năm và đã trả lãi 3 lần. Lãi suất thị trường hiện tại là 9%/năm. Giá trái phiếu X ở đầu năm thứ 4 là bao nhiêu?",
+    "options": ["95.070 đồng/trái phiếu", "100.000 đồng/trái phiếu", "101.759 đồng/trái phiếu", "99.850 đồng/trái phiếu"],
+    "answer": "C",
+    "why": "Còn 2 kỳ. Trái tức là 10.000 đồng mỗi kỳ, kỳ cuối thu thêm 100.000 đồng mệnh giá. Giá = 10.000/1,09 + 110.000/1,09^2 ≈ **101.759 đồng**. Lãi suất thị trường 9% dùng để quy dòng tiền về hiện tại."
+  },
+  {
+    "number": "bs-09", "ch": 7, "source": "TNM TỔNG ÔN · Trang 2 · Câu 7",
+    "question": "Trái phiếu Y có mệnh giá 100.000 đồng, kỳ hạn 5 năm, lãi suất danh nghĩa 10%/năm, trả lãi cuối mỗi năm và đã trả lãi 4 lần. Vào đầu năm thứ 5, nhà đầu tư A yêu cầu mức sinh lời 12%/năm. Giá thị trường là 99.000 đồng/trái phiếu. Theo mô hình định giá, A có nên mua không?",
+    "options": ["Không nên mua vì giá ước định nhỏ hơn giá thị trường", "Nên mua vì giá ước định lớn hơn giá thị trường", "Nên mua vì giá ước định nhỏ hơn giá thị trường", "Không nên mua vì giá ước định lớn hơn giá thị trường"],
+    "answer": "A",
+    "why": "Còn một kỳ và dòng tiền cuối kỳ là 10.000 + 100.000 = 110.000 đồng. Giá ước định = 110.000/1,12 ≈ **98.214,3 đồng**. Trả 99.000 đồng cao hơn giá ước định nên lợi suất nhận được thấp hơn 12% mà A yêu cầu."
+  },
+  {
+    "number": "bs-10", "ch": 7, "source": "TNM TỔNG ÔN · Trang 4 · Câu 11",
+    "question": "Trái phiếu X có mệnh giá 100.000 đồng, kỳ hạn 5 năm, lãi suất danh nghĩa 10%/năm, trả lãi cuối mỗi năm và đã trả lãi 2 lần. Lãi suất thị trường hiện tại là 10%/năm. Giá trái phiếu X ở đầu năm thứ 3 là bao nhiêu?",
+    "options": ["107.566,5 đồng/trái phiếu", "103.566,5 đồng/trái phiếu", "105.566,5 đồng/trái phiếu", "100.000 đồng/trái phiếu"],
+    "answer": "D",
+    "why": "Còn 3 kỳ, lần lượt thu 10.000, 10.000 và 110.000 đồng. Chiết khấu 10% mỗi kỳ được 10.000/1,10 + 10.000/1,10^2 + 110.000/1,10^3 = **100.000 đồng**. Mẹo kiểm tra tại ngày trả lãi, sau khi lãi đã trả: suất coupon bằng suất thị trường thì giá bằng mệnh giá."
+  },
+  {
+    "number": "bs-11", "ch": 7, "source": "TNM TỔNG ÔN · Trang 6 · Câu 20",
+    "question": "Trái phiếu X có mệnh giá 100.000 đồng/trái phiếu, kỳ hạn 5 năm, lãi suất danh nghĩa 10%/năm, phát hành cách đây 2 năm và đã trả lãi 2 lần. Đầu năm thứ 3, giá thị trường là 101.000 đồng/trái phiếu. Nhà đầu tư A dự định mua và giữ đến đáo hạn. Lãi suất đáo hạn của trái phiếu là bao nhiêu?",
+    "options": ["10,5%", "10,1%", "9,9%", "9,6%"],
+    "answer": "D",
+    "why": "A bỏ 101.000 đồng lúc mua và còn nhận 3 dòng tiền hằng năm: 10.000, 10.000 và 110.000 đồng. Đặt tổng giá trị hiện tại của ba khoản bằng 101.000. Suất chiết khấu giải được là **khoảng 9,60%/năm**. Vì mua cao hơn mệnh giá, YTM hợp lý phải thấp hơn coupon 10%."
+  },
+  {
+    "number": "bs-12", "ch": 5, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 46 · Câu 10",
+    "question": "Khoản mục nào không bị ảnh hưởng khi công ty phát hành trái phiếu dài hạn để huy động tiền?",
+    "options": ["Tài sản", "Tổng số nợ", "Vốn lưu động", "Vốn cổ phần"],
+    "answer": "D",
+    "why": "Ngay khi thu tiền, tiền mặt tăng và nợ dài hạn tăng. Nếu tiền còn nằm trong tài sản ngắn hạn, vốn lưu động cũng tăng vì nợ ngắn hạn không đổi. Trái phiếu là vốn vay nên **vốn cổ phần giữ nguyên tại lúc phát hành**."
+  },
+  {
+    "number": "bs-13", "ch": 7, "source": "TNM TỔNG ÔN · Trang 3 · Câu 8",
+    "question": "Cổ phiếu X vừa trả cổ tức năm N là 2.000 đồng/cổ phiếu. Từ năm N+1, công ty duy trì mức tăng cổ tức đều đặn 6%/năm. Tỷ suất lợi tức yêu cầu là 10%/năm. Giá ước định một cổ phiếu X ngày 01/01/N+1 là bao nhiêu?",
+    "options": ["53.000 đồng/cổ phiếu", "40.000 đồng/cổ phiếu", "63.000 đồng/cổ phiếu", "21.000 đồng/cổ phiếu"],
+    "answer": "A",
+    "why": "2.000 là cổ tức **vừa trả** (D₀). Cổ tức sẽ nhận năm sau là D₁ = 2.000 × 1,06 = 2.120 đồng. Vì cổ tức tăng đều và r > g, dùng Gordon: P₀ = D₁/(r − g) = 2.120/(10% − 6%) = **53.000 đồng/cổ phiếu**."
+  },
+  {
+    "number": "bs-14", "ch": 7, "source": "TNM TỔNG ÔN · Trang 4 · Câu 12",
+    "question": "Cổ phiếu X vừa trả cổ tức năm N là 2.000 đồng/cổ phiếu. Hai năm N+1 và N+2, cổ tức tăng 6% mỗi năm. Sau đó cổ tức tăng đều 5%/năm. Lãi suất thị trường ổn định 10%/năm. Giá ước định một cổ phiếu X ở đầu năm N+1 là bao nhiêu?",
+    "options": ["38.267,5 đồng/cổ phiếu", "42.785,5 đồng/cổ phiếu", "21.000 đồng/cổ phiếu", "46.305 đồng/cổ phiếu"],
+    "answer": "B",
+    "why": "Tính lần lượt D₁ = 2.120, D₂ = 2.247,2 và D₃ = 2.359,56 đồng. Cuối năm thứ hai, giá ngay sau cổ tức là P₂ = D₃/(10% − 5%) = 47.191,2 đồng. Quy hai cổ tức và giá cuối kỳ về hôm nay: 2.120/1,10 + (2.247,2 + 47.191,2)/1,10^2 ≈ **42.785,5 đồng**."
+  },
+  {
+    "number": "bs-15", "ch": 7, "source": "TNM TỔNG ÔN · Trang 5 · Câu 15",
+    "question": "Cổ phiếu X vừa trả cổ tức năm N là 2.000 đồng/cổ phiếu. Hai năm N+1 và N+2, cổ tức tăng 6% mỗi năm. Sau đó cổ tức tăng đều 5%/năm. Lãi suất thị trường ổn định 10%/năm. Giá ước định một cổ phiếu X sau 2 năm tính từ 01/01/N+1 là bao nhiêu?",
+    "options": ["38.267,5 đồng/cổ phiếu", "47.191,2 đồng/cổ phiếu", "21.000 đồng/cổ phiếu", "42.785,5 đồng/cổ phiếu"],
+    "answer": "B",
+    "why": "Mốc cần định giá là t = 2, lúc cổ tức D₂ đã trả. Khoản kế tiếp là D₃ = 2.000 × 1,06^2 × 1,05 = 2.359,56 đồng. Từ đó cổ tức tăng đều 5%, nên P₂ = D₃/(10% − 5%) = **47.191,2 đồng/cổ phiếu**. Dừng ở P₂ vì đề hỏi giá sau hai năm."
+  },
+  {
+    "number": "bs-16", "ch": 7, "source": "TNM TỔNG ÔN · Trang 76 · Câu 382",
+    "question": "Áp dụng công thức định giá cổ phiếu có cổ tức tăng đều. Nếu D₁ là 2.000 đồng/cổ phiếu, tốc độ tăng cổ tức g = 10% và tỷ suất yêu cầu i = 12%, giá cổ phiếu hiện tại là bao nhiêu?",
+    "options": ["100.000 đồng", "150.000 đồng", "110.000 đồng", "112.000 đồng"],
+    "answer": "A",
+    "why": "Đề đã cho **D₁**, tức cổ tức kỳ tới. Dùng trực tiếp P₀ = D₁/(i − g) = 2.000/(0,12 − 0,10) = **100.000 đồng/cổ phiếu**. Nhân thêm 1,10 sẽ tính tăng trưởng hai lần."
+  },
+  {
+    "number": "bs-17", "ch": 5, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 42 · Câu 9",
+    "question": "Người nắm giữ cổ phiếu được gọi là gì?",
+    "options": ["Cổ đông", "Chủ nợ", "Trái chủ", "Thành viên"],
+    "answer": "A",
+    "why": "Cổ phiếu thể hiện phần vốn sở hữu trong công ty cổ phần, nên người nắm giữ là **cổ đông**. Trái phiếu thể hiện khoản cho tổ chức phát hành vay, nên người nắm giữ trái phiếu là trái chủ và có vị thế chủ nợ."
+  },
+  {
+    "number": "bs-18", "ch": 5, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 43 · Câu 16",
+    "question": "Phát biểu nào sai khi công ty phát hành thêm cổ phiếu để trả cổ tức theo cùng tỷ lệ cho các cổ đông?",
+    "options": ["Tổng tài sản không thay đổi", "Vốn điều lệ không thay đổi", "Vốn chủ sở hữu không thay đổi", "Tỷ lệ sở hữu của cổ đông không đổi"],
+    "answer": "B",
+    "why": "Công ty chuyển một phần lợi nhuận giữ lại sang vốn góp, nên **vốn điều lệ tăng** và tổng vốn chủ sở hữu giữ nguyên. Công ty không chi tiền cho cổ đông trong giao dịch này, nên tổng tài sản giữ nguyên. Ví dụ, nếu mọi người cùng được thêm 10% cổ phiếu thì số cổ phiếu của mỗi người và tổng cổ phiếu cùng tăng 10%, nên tỷ lệ sở hữu như cũ."
+  },
+  {
+    "number": "bs-19", "ch": 7, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 41 · Câu 3",
+    "question": "Tỷ suất sinh lời kỳ vọng khi đầu tư vào cổ phiếu A là bao nhiêu?\nTình trạng kinh tế | Xác suất | Tỷ suất sinh lời\n1 | 20% | −5%\n2 | 40% | 15%\n3 | 40% | 25%",
+    "options": ["12%", "18%", "21%", "15%"],
+    "answer": "D",
+    "why": "Nhân lợi suất của mỗi kịch bản với xác suất của chính kịch bản đó. Ba đóng góp lần lượt là 0,20 × (−5%) = −1%, 0,40 × 15% = 6% và 0,40 × 25% = 10%. Cộng lại: −1% + 6% + 10% = **15%**."
+  },
+  {
+    "number": "bs-20", "ch": 7, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 41 · Câu 4",
+    "question": "Bốn tình trạng kinh tế trong năm tới có khả năng xảy ra như nhau. Mức sinh lời của cổ phiếu PVD trong bốn tình trạng lần lượt là 4%, 7%, 9% và 6%. Tỷ suất sinh lời kỳ vọng là bao nhiêu?",
+    "options": ["6%", "7%", "7,5%", "6,5%"],
+    "answer": "D",
+    "why": "«Khả năng như nhau» nghĩa là mỗi tình trạng có xác suất 1/4. Lấy trung bình cộng: (4% + 7% + 9% + 6%)/4 = **6,5%**."
+  },
+  {
+    "number": "bs-21", "ch": 1, "source": "ĐỀ TNM · Trang 3 · Câu 15",
+    "question": "Điều kiện nào sau đây không phải là cơ sở ra đời của thị trường tài chính?",
+    "options": ["Các nhu cầu giao lưu vốn được khuyến khích trong nền kinh tế", "Các trung gian tài chính được hình thành và hoạt động có hiệu quả", "Thể chế thị trường được duy trì trong nền kinh tế", "Có việc phát hành cổ phiếu trên thị trường"],
+    "answer": "D",
+    "why": "Theo chương 1, ba nền tảng là có nhu cầu chuyển vốn, có khuôn khổ thị trường và có trung gian tài chính hoạt động hiệu quả. **Phát hành cổ phiếu** chỉ là một hình thức huy động vốn. Đề hỏi «không phải» nên chọn hoạt động cụ thể này."
+  },
+  {
+    "number": "bs-22", "ch": 2, "source": "ĐỀ TNM · Trang 3 · Câu 16",
+    "question": "Theo cách phân loại trong đề, thị trường tiền tệ gồm những bộ phận nào?",
+    "options": ["Thị trường tín dụng ngắn hạn, thị trường liên ngân hàng, thị trường mở và thị trường ngoại hối", "Thị trường liên ngân hàng, thị trường mở, thị trường cổ phiếu và thị trường trái phiếu", "Thị trường chứng khoán, thị trường mở, thị trường tín dụng và thị trường ngoại hối", "Thị trường tín dụng ngắn hạn, thị trường liên ngân hàng, thị trường mở và thị trường chứng khoán"],
+    "answer": "A",
+    "why": "Nhìn vào mục đích **giao dịch vốn ngắn hạn**. Trong bốn phương án, A có tín dụng ngắn hạn, liên ngân hàng, thị trường mở và ngoại hối theo cách phân loại của đề. Sơ đồ chương 1 dùng cách gọi «chứng khoán ngắn hạn» cho một bộ phận, còn chương 2 trình bày riêng nghiệp vụ thị trường mở. Khi thấy «thị trường chứng khoán» nói chung hoặc «thị trường cổ phiếu», cần xem lại vì phạm vi ấy rộng hơn nhóm công cụ tiền tệ."
+  },
+  {
+    "number": "bs-23", "ch": 1, "source": "ĐỀ TNM · Trang 4 · Câu 22",
+    "question": "Điều nào sau đây đúng khi so sánh các công cụ của thị trường vốn với các công cụ của thị trường tiền tệ?",
+    "options": ["Các công cụ của thị trường vốn có độ rủi ro thấp hơn và thời hạn dài hơn", "Các công cụ của thị trường vốn có độ rủi ro cao hơn và thời hạn dài hơn", "Các công cụ của thị trường vốn thường có thời hạn ngắn hơn", "Các công cụ của thị trường vốn có mức lợi tức thấp hơn"],
+    "answer": "B",
+    "why": "Theo so sánh khái quát trong chương 1, thị trường tiền tệ dùng công cụ ngắn hạn, còn thị trường vốn phục vụ vốn trung và dài hạn. Thời gian dài hơn thường khiến dòng tiền chịu nhiều bất định hơn. Đó là lý do B phù hợp với so sánh chung của đề; từng khoản đầu tư vẫn có rủi ro riêng."
+  },
+  {
+    "number": "bs-24", "ch": 1, "source": "ĐỀ TNM · Trang 5 · Câu 26",
+    "question": "Thị trường tài chính cũng có thể hiểu là ____ các công cụ tài chính ngắn hạn, trung hạn, dài hạn nhằm đáp ứng nhu cầu khác nhau của các chủ thể trong nền kinh tế.",
+    "options": ["Nơi chuyển đổi và huy động", "Nơi phát hành", "Nơi mua bán, trao đổi", "Nơi chuyển giao"],
+    "answer": "C",
+    "why": "Cụm **mua bán, trao đổi** bao quát giao dịch công cụ tài chính. Ví dụ, chứng khoán được phát hành ở sơ cấp rồi có thể được mua đi bán lại ở thứ cấp. «Nơi phát hành» chỉ bao quát chặng đầu."
+  },
+  {
+    "number": "bs-25", "ch": 5, "source": "TỔNG ÔN (ĐẦY ĐỦ) · Trang 41 · Câu 6",
+    "question": "Trong các hình thức ủy thác phát hành sau, hình thức nào mang lại rủi ro thấp nhất cho nhà phát hành?",
+    "options": ["Bảo lãnh với cam kết chắc chắn", "Bảo lãnh dự phòng", "Bảo lãnh tất cả hoặc không", "Bảo lãnh với cố gắng tối đa"],
+    "answer": "A",
+    "why": "Với **cam kết chắc chắn**, bên bảo lãnh đồng ý mua lượng chứng khoán theo cam kết để phân phối, nên gánh rủi ro không bán hết. Với «cố gắng tối đa», bên bảo lãnh chỉ cố gắng bán cho nhà đầu tư, nên tổ chức phát hành còn chịu rủi ro thiếu vốn."
+  }
+]

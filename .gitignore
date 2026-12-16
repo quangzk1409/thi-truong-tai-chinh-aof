@@ -1,0 +1,24 @@
+# Khóa và cấu hình riêng của máy
+.env*
+.vercel
+__pycache__/
+.playwright-mcp/
+.impeccable/
+batch.js
+
+# Tài liệu gốc, ảnh quét, bản nháp OCR và bản sao lưu: chỉ giữ trên máy
+/work/*
+!/work/lms/
+/work/lms/ocr/*
+!/work/lms/ocr/split.json
+/work/lms/offline/
+/work/lms/index/
+/work/lms/drive-scans/
+/work/lms/drive*.json
+/work/lms/quiz-audit.json
+/work/lms/*.png
+/work/lms/answers/src/
+
+# Bản một tệp dựng ra từ build.py
+/outputs/*
+!/outputs/web/
