@@ -252,12 +252,10 @@ const {chromium} = require(process.env.TTTC_PLAYWRIGHT);
   await page.getByLabel('Tìm bài').fill('');
   await page.getByLabel('Chủ đề').selectOption('');
   await page.screenshot({path:'work/lms/bank-desktop.png'});
-  await page.getByRole('link',{name:'25 câu trắc nghiệm bổ sung'}).click();
-  await page.getByRole('heading',{name:'25 câu trắc nghiệm bổ sung'}).waitFor();
-  assert.equal(await page.locator('.exercise-row').count(),25);
-  const additions = await page.evaluate(()=>addedQuizRows.map(([pack,q])=>[pack.id,q.number,q.answer]));
+  assert.equal(await page.getByRole('link',{name:/câu trắc nghiệm bổ sung/}).count(),0);
+  const additions = await page.evaluate(()=>uniquePacks.flatMap(pack=>pack.choices.filter(q=>q.source).map(q=>[pack.id,q.number,q.answer])));
   assert.equal(new Set(additions.map(([,number])=>number)).size,25);
-  await page.getByRole('link',{name:/Lệnh giới hạn bán là lệnh/}).click();
+  await page.goto(`${url}#tu-luyen/${additions.find(([,number])=>number==="bs-01")[0]}/bs-01`);
   const newQuestion = page.locator('#cau-bs-01');
   await newQuestion.waitFor();
   assert.equal(await newQuestion.getByRole('radio').count(),4);
@@ -304,7 +302,7 @@ const {chromium} = require(process.env.TTTC_PLAYWRIGHT);
   await page.getByRole('heading',{name:'Ngân hàng bài tập'}).waitFor();
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth));
   await page.screenshot({path:'work/lms/bank-mobile.png'});
-  for (const route of ['ly-thuyet/2','ly-thuyet/6','ly-thuyet/7','bai/75','bai/de05','cong-thuc','tu-luyen/on-6','chu-de/khop','review','tu-khoa','kho-bai/moi','tu-luyen/on-7/bs-19']) {
+  for (const route of ['ly-thuyet/2','ly-thuyet/6','ly-thuyet/7','bai/75','bai/de05','cong-thuc','tu-luyen/on-6','chu-de/khop','review','tu-khoa','tu-luyen/on-7/bs-19']) {
     await page.goto(`${url}#${route}`);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),route);
   }

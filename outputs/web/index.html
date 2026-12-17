@@ -3091,16 +3091,8 @@ const packGrade = pack => {
     waiting:pack.choices.filter(q=>picked[q.number] && seen[q.number]!==picked[q.number]).length};
 };
 const quizPacks = practicePacks.filter(pack=>pack.choices?.length && !pack.automatic);
-const addedQuizRows = uniquePacks.flatMap(pack=>pack.choices.filter(q=>q.source).map(q=>[pack,q]));
-
 function questionLinks(rows) {
   return `<div class="exercise-list">${rows.map(([pack,q])=>`<a class="exercise-row" href="#tu-luyen/${pack.id}/${q.number}"><span><strong>${safe(q.question.replace(/\n/g,' '))}</strong><small>Chương ${pack.chapter}${q.source?` · ${safe(q.source)}`:''}</small></span><span class="exercise-state">Mở câu</span></a>`).join('')}</div>`;
-}
-
-function addedQuizPage() {
-  return `<div class="breadcrumb"><a href="#kho-bai">Ngân hàng bài</a></div>
-    <header class="page-head"><h1>${addedQuizRows.length} câu trắc nghiệm bổ sung</h1><p>Chọn một câu để làm trong chương tương ứng và xem lời giải sau khi kiểm tra.</p></header>
-    ${questionLinks(addedQuizRows)}`;
 }
 
 const keywordFilter = {search:'',chapter:''};
@@ -3572,7 +3564,7 @@ function renderChrome() {
   sidebar.innerHTML = `<p class="side-label">Nhóm bài</p>
     <nav class="side-nav" aria-label="Sáu nhóm bài">${topics.map(topic => `<a class="side-link" href="${topicHref(topic.id)}" ${effectiveTopic===topic.id?'aria-current="page"':''}>${safe(topic.title)}</a>`).join('')}</nav>`;
   const view = activeRoute?.view;
-  const section = view==='quiz' || view==='added-quiz' || (view==='exercise' && packById[activeRoute.id]) ? 'bank' :
+  const section = view==='quiz' || (view==='exercise' && packById[activeRoute.id]) ? 'bank' :
     view==='keywords' ? 'theory' : ['review','bank','formulas','theory'].includes(view) ? view : 'learn';
   document.querySelectorAll('[data-nav]').forEach(link => {
     if (link.dataset.nav === section) link.setAttribute('aria-current','page');
@@ -3767,8 +3759,7 @@ function bankResults() {
 
 function bankPage() {
   return `<header class="page-head"><h1>Ngân hàng bài tập</h1><p>${bookCatalog.length} bài sách, ${practicePacks.filter(pack=>pack.automatic).length} ví dụ và đề có lời giải từng bước, ${quizPacks.length} bộ trắc nghiệm chấm tự động.</p></header>
-    <div class="study-links"><a class="button secondary" href="#kho-bai/moi">${addedQuizRows.length} câu trắc nghiệm bổ sung</a>
-      <a class="button secondary" href="#tu-khoa">Tra bảng từ khóa</a></div>
+    <div class="study-links"><a class="button secondary" href="#tu-khoa">Tra bảng từ khóa</a></div>
     <div class="filters" aria-label="Lọc ngân hàng bài">
       <label>Tìm bài<input type="search" data-filter="bank:search" value="${safe(bankFilters.search)}" placeholder="Ví dụ Bài 32, tỷ giá, cổ phiếu quỹ"></label>
       <label>Chủ đề<select data-filter="bank:group">${optionMarkup('','Tất cả chủ đề',bankFilters.group)}${bookGroups.map(group=>optionMarkup(group.id,group.title,bankFilters.group)).join('')}${optionMarkup('on','Trắc nghiệm theo chương',bankFilters.group)}${optionMarkup('vidu','Ví dụ và bài tổng hợp',bankFilters.group)}${optionMarkup('de','Đề tự luận TTTC',bankFilters.group)}${importedDrivePacks.length?optionMarkup('drive-de','Đề trắc nghiệm',bankFilters.group):''}</select></label>
@@ -3788,7 +3779,6 @@ function route() {
   if (view==='chu-de' && lessonsById[id]) return {view:'topic',id,topic:id};
   if (opens && exerciseById[id]) return {view:'exercise',id,topic:exerciseById[id].topic};
   if (opens && packById[id]) return {view:'quiz',id,target};
-  if (view==='kho-bai' && id==='moi') return {view:'added-quiz'};
   if (view==='kho-bai') return {view:'bank',id};
   if (view==='ly-thuyet') return {view:'theory',id};
   if (view==='cong-thuc') return {view:'formulas',id};
@@ -3823,7 +3813,6 @@ function render({navigate=false, focus} = {}) {
   else if (view==='exercise') main.innerHTML = exercisePage(exerciseById[id]);
   else if (view==='review') main.innerHTML = reviewPage();
   else if (view==='bank') main.innerHTML = bankPage();
-  else if (view==='added-quiz') main.innerHTML = addedQuizPage();
   else if (view==='formulas') main.innerHTML = formulaPage();
   else if (view==='theory') main.innerHTML = theoryPage(courseTheory.find(chapter=>String(chapter.id)===id));
   else if (view==='keywords') main.innerHTML = keywordPage();

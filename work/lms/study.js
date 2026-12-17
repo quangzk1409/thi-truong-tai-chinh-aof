@@ -93,16 +93,8 @@ const packGrade = pack => {
     waiting:pack.choices.filter(q=>picked[q.number] && seen[q.number]!==picked[q.number]).length};
 };
 const quizPacks = practicePacks.filter(pack=>pack.choices?.length && !pack.automatic);
-const addedQuizRows = uniquePacks.flatMap(pack=>pack.choices.filter(q=>q.source).map(q=>[pack,q]));
-
 function questionLinks(rows) {
   return `<div class="exercise-list">${rows.map(([pack,q])=>`<a class="exercise-row" href="#tu-luyen/${pack.id}/${q.number}"><span><strong>${safe(q.question.replace(/\n/g,' '))}</strong><small>Chương ${pack.chapter}${q.source?` · ${safe(q.source)}`:''}</small></span><span class="exercise-state">Mở câu</span></a>`).join('')}</div>`;
-}
-
-function addedQuizPage() {
-  return `<div class="breadcrumb"><a href="#kho-bai">Ngân hàng bài</a></div>
-    <header class="page-head"><h1>${addedQuizRows.length} câu trắc nghiệm bổ sung</h1><p>Chọn một câu để làm trong chương tương ứng và xem lời giải sau khi kiểm tra.</p></header>
-    ${questionLinks(addedQuizRows)}`;
 }
 
 const keywordFilter = {search:'',chapter:''};

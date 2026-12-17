@@ -24,11 +24,9 @@ async function verifyProduction(site) {
     assert.equal(await page.evaluate(() => uniquePacks.flatMap(pack => pack.choices).length), 769);
 
     await page.getByRole('link', { name: 'Ngân hàng bài', exact: true }).click();
-    await page.getByRole('link', { name: '25 câu trắc nghiệm bổ sung' }).click();
-    await page.getByRole('heading', { name: '25 câu trắc nghiệm bổ sung' }).waitFor();
-    assert.equal(await page.locator('.exercise-row').count(), 25);
-
-    await page.getByRole('link', { name: /Lệnh giới hạn bán là lệnh/ }).click();
+    assert.equal(await page.getByRole('link', { name: /câu trắc nghiệm bổ sung/ }).count(), 0);
+    const first = await page.evaluate(() => uniquePacks.flatMap(pack=>pack.choices.filter(q=>q.source).map(q=>[pack.id,q.number,q.answer])).find(([, number]) => number === "bs-01")[0]);
+    await page.goto(new URL(`#tu-luyen/${first}/bs-01`, url).href);
     const limitOrder = page.locator('#cau-bs-01');
     await limitOrder.waitFor();
     assert.equal(await limitOrder.getByRole('radio').count(), 4);
