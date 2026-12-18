@@ -177,7 +177,7 @@ const {chromium} = require(process.env.TTTC_PLAYWRIGHT);
   // Công thức: tìm, thay số, mở thẳng theo đường dẫn.
   await page.locator('[data-nav="formulas"]').click();
   await page.getByRole('heading',{name:'Sổ công thức'}).waitFor();
-  assert.equal(await page.locator('.formula').count(),60);
+  assert.equal(await page.locator('.formula').count(),65);
   await page.getByLabel('Tìm công thức').fill('tăng đều');
   const gordon = page.locator('#f-gordon');
   await gordon.locator('.calc summary').click();
